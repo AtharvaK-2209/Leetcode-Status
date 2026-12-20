@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1470-shuffle-the-array](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1470-shuffle-the-array) |
 | [1563-stone-game-v](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1563-stone-game-v) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1872-stone-game-viii](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1872-stone-game-viii) |
