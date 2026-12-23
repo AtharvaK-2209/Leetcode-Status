@@ -11,21 +11,6 @@
 class Solution {
 public:
     ListNode* deleteMiddle(ListNode* head) {
-        // int count = 1;
-        // ListNode* temp = head;
-        // while(temp->next == nullptr) {
-        //     temp = temp->next;
-        //     count++;
-        // }
-        // ListNode* curr = head;
-        // int i = 0;
-        // while(i != (count/2)){
-        //     curr = curr->next;
-        //     i++;
-        // }
-        // ListNode* del = curr->next;
-        // curr->next = del->next;
-        // delete del;
         if(head == nullptr || head->next == nullptr) return nullptr;
         ListNode* fast = head;
         ListNode* slow = head;
