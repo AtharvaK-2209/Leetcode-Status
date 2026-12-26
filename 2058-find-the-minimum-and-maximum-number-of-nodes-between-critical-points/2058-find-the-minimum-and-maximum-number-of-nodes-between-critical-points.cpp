@@ -13,9 +13,9 @@ public:
     vector<int> nodesBetweenCriticalPoints(ListNode* head) {
         vector<int> pos;
         ListNode* prev = head;
-        ListNode* curr = head-> next;
+        ListNode* curr = head->next;
 
-        int idx = 1;
+        int idx = 2;
         // finding local maxima and local minima
         while(curr != nullptr && curr->next != nullptr) {
             if((curr->val > prev->val && curr->val > curr->next->val ) || 
