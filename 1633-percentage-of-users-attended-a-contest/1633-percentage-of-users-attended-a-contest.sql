@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-SELECT r.contest_id, ROUND(( COUNT(r.user_id)/(
+SELECT r.contest_id, ROUND(( COUNT(*)/(
     SELECT COUNT(*)
         FROM Users u
     )
