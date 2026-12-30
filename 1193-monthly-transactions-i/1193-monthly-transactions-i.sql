@@ -7,7 +7,7 @@
 -- DATE_FORMAT(date, user defined format) lets us to extract date based on our requirement 
 
 SELECT
-    DATE_FORMAT(trans_date, '%Y-%m') AS month,
+    DATE_FORMAT(trans_date, '%Y-%m') AS month,  -- %Y gives 4 digit year, %y gives 2 digit year
     country,
     COUNT(*) AS trans_count,
     SUM(CASE WHEN state = 'approved' THEN 1 ELSE 0 END) AS approved_count,
