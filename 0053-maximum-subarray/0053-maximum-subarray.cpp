@@ -2,7 +2,7 @@ class Solution {
 public:
     int maxSubArray(vector<int>& nums) {
         int n = nums.size();
-        int maxSum = INT_MIN;
+        int maxSum = nums[0];
         
         // Brute Force Approach : Calculate maxSum for every possible subarray at index i
         // for(int i = 0; i< n; i++){
@@ -15,18 +15,17 @@ public:
         // }
 
         // Optimal Approach : Kdane's Algorithm
-        int currentSum = 0;
-        for(int i = 0 ; i < n ; i++){
-            currentSum += nums[i];
-            maxSum = max(maxSum, currentSum);
+        long long currentSum = nums[0];
 
-            if(currentSum < 0) {
-                currentSum = 0;
+        for (int index = 1; index < n; index++) {
+            currentSum = max(
+                (long long) nums[index],
+                currentSum + nums[index]
+            );
+            if (currentSum > maxSum) {
+                maxSum = currentSum;
             }
-
-            
         }
-
         return maxSum;
     }
 };
