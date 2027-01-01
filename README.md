@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0004-median-of-two-sorted-arrays) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0278-first-bad-version) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Hash Table
 |  |
@@ -411,4 +412,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1934-confirmation-rate) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
