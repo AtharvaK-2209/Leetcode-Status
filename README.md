@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0268-missing-number) |
 | [1386-cinema-seat-allocation](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1386-cinema-seat-allocation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AtharvaK-2209/Leetcode-Status/tree/master/2053-kth-distinct-string-in-an-array) |
